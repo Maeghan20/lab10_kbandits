@@ -1,0 +1,8 @@
+SUBMISSION CHECKLIST
+[ ] Replace XXX in folder name with your last three register-number digits.
+[ ] Open notebooks/Lab10_K_Armed_Bandit.ipynb and Run All.
+[ ] Confirm both required plots display.
+[ ] Run: python -m streamlit run app.py
+[ ] In the Streamlit sidebar, keep 2,000 problems, 1,000 steps, seed 42 for the required run.
+[ ] Be prepared to explain exploration vs exploitation, sample-average update, random tie-breaking, and the non-stationary extension.
+[ ] Upload the notebook and project files as instructed by your lecturer.
